@@ -1,0 +1,6 @@
+{
+  "name": "مسیر نور — مسابقه بزرگ مبعث",
+  "description": "مسابقه بزرگ دانستنی‌های مبعث و سیره پیامبر اکرم (ص) — موقوفه حاج محمود حوریه، برگزارکننده برنامه‌های دینی، فرهنگی و اجتماعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
